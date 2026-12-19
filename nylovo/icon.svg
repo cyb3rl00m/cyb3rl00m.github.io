@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <!-- Nylovo app icon. Vector reconstruction of brand/source/nylovo-logo-approved.png.
+       The N is three round-capped strokes (stems 194, diagonal 208) on a 1254 grid.
+       Copyright (c) 2026 cyb3rl00m. All rights reserved. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1254" y2="1254" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F242E"/>
+      <stop offset="1" stop-color="#0F141D"/>
+    </linearGradient>
+    <!-- Left stem: shaded where it tucks under the diagonal (measured along the diagonal's normal). -->
+    <linearGradient id="left" x1="553.8" y1="689.3" x2="406" y2="823.9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F68CF"/>
+      <stop offset="0.13" stop-color="#2871D2"/>
+      <stop offset="0.33" stop-color="#4390E9"/>
+      <stop offset="0.74" stop-color="#63AAF8"/>
+      <stop offset="1" stop-color="#73B6FC"/>
+    </linearGradient>
+    <linearGradient id="right" x1="697.2" y1="558.7" x2="992.8" y2="289.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D6AD4"/>
+      <stop offset="0.08" stop-color="#2D7AE0"/>
+      <stop offset="0.18" stop-color="#3B8AEB"/>
+      <stop offset="0.28" stop-color="#4E9CF6"/>
+      <stop offset="0.38" stop-color="#5CA7FC"/>
+      <stop offset="0.48" stop-color="#66ABFB"/>
+      <stop offset="0.58" stop-color="#71B3FC"/>
+      <stop offset="0.69" stop-color="#7BB9FD"/>
+      <stop offset="0.79" stop-color="#80BDFC"/>
+      <stop offset="0.89" stop-color="#88C1FC"/>
+      <stop offset="1" stop-color="#8FC5FC"/>
+    </linearGradient>
+    <linearGradient id="diag" x1="355" y1="327" x2="896" y2="921" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A8D3FC"/>
+      <stop offset="0.25" stop-color="#96C8FC"/>
+      <stop offset="0.5" stop-color="#86BFFC"/>
+      <stop offset="0.75" stop-color="#6EB2FD"/>
+      <stop offset="1" stop-color="#57A2FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1254" height="1254" rx="282" fill="url(#bg)"/>
+  <g fill="none" stroke-width="194" stroke-linecap="round">
+    <path d="M355 327V921" stroke="url(#left)"/>
+    <path d="M896 327V921" stroke="url(#right)"/>
+    <path d="M361 327L896 921" stroke="url(#diag)" stroke-width="208"/>
+  </g>
+</svg>

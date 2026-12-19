@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nylovo</title>
-<meta name="claude:search" content="Website for Nylovo, a free app that connects an Android phone and a Mac over the local network. Dark navy landing page with an illustrated phone and laptop, a feature list, download section, Mac first-launch steps, FAQ and links to privacy policy, terms and legal notice.">
 <meta name="description" content="Nylovo connects your Android phone and your Mac over your own Wi-Fi: files, clipboard and notifications. Free, no account, no cloud.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -124,6 +125,7 @@
 
 <style>
 #download{background:linear-gradient(180deg,#132036,var(--bg))}
+.sum{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
 .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:26px}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px}
 .card p{color:var(--soft)}
@@ -150,6 +152,7 @@
   <div class="how">
     <h3>Opening Nylovo on your Mac the first time</h3>
     <p style="color:var(--soft)">The Mac app is downloaded from this site rather than the App Store, so macOS asks you to confirm it once.</p>
+    <p class="sum">SHA-256 of Nylovo.dmg 1.0.0: <code>02ef95480e76acbbd5c35529165f32160841888f91408df12f5749e7e71008c5</code></p>
     <ol>
       <li>Open the downloaded file and drag <b>Nylovo</b> into <b>Applications</b>.</li>
       <li>Open Nylovo. If macOS says it can't check the app, click <b>Done</b>.</li>
